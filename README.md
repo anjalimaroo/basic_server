@@ -66,7 +66,7 @@ The server follows these steps for each connection:
 4. **Accepting**: Accepts client connections via `accept()`
 5. **Reading**: Reads the HTTP request from the client
 6. **Responding**: Sends back an HTML response
-7. **Closing**: Closes the connection and repeats
+7. **Closing**: Closes the connection
 
 ### Request-Response Flow
 ```
